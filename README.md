@@ -4,6 +4,7 @@
 
 | 스킬 | 용도 |
 | --- | --- |
+| [article-ko](article-ko/SKILL.md) | 영문 기사 링크를 한글 번역 HTML 한 파일로 정리 |
 | [audit-app-logic](audit-app-logic/SKILL.md) | 앱 로직 조사·시나리오 검증·수정 검토 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
