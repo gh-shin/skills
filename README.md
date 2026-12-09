@@ -6,6 +6,7 @@
 | --- | --- |
 | [article-ko](article-ko/SKILL.md) | 영문 기사 링크를 한글 번역 HTML 한 파일로 정리 |
 | [audit-app-logic](audit-app-logic/SKILL.md) | 앱 로직 조사·시나리오 검증·수정 검토 |
+| [ios-appium-wda](ios-appium-wda/SKILL.md) | Appium·WebDriverAgent로 iPhone·iPad 실기기 설치·조작·잠금·오류 진단 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
 | [workflow](workflow/SKILL.md) | 모호하거나 다단계인 작업의 인터뷰·목표 합의·실행·검토·재개 |
