@@ -10,7 +10,7 @@
 | [lessons-learned](lessons-learned/SKILL.md) | 재작업을 부른 판단과 전제를 추적하고 다음 작업의 검증 순서와 진행·중단 기준을 개선 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
-| [workflow](workflow/SKILL.md) | [검수 기준과 하네스](workflow/references/evaluation.md) 사전 검증, 항목별 실행·감사·재개, 최종 통합 판정 |
+| [workflow](workflow/SKILL.md) | [검수 기준과 하네스](workflow/references/evaluation.md) 사전 검증, 항목별 실행·감사·재개, [실행 증거 재검토](workflow/references/evidence.md)와 통합 판정 |
 
 ## 설치
 
