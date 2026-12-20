@@ -1,3 +1,4 @@
 interface:
   display_name: "Workflow"
-  short_description: "목표부터 완료까지 필요한 결정·지속 기록·복구와 검증을 이어갑니다"
+  short_description: "전제를 점검하고 항목별 실행·검증·감사와 중단 후 재개를 관리합니다"
+  default_prompt: "$workflow 합의한 범위를 검증 가능한 단위로 나누고 각 항목의 검증과 감사를 마친 뒤 전체 결과를 확인해 주세요."

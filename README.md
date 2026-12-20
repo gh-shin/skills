@@ -10,7 +10,7 @@
 | [lessons-learned](lessons-learned/SKILL.md) | 재작업을 부른 판단과 전제를 추적하고 다음 작업의 검증 순서와 진행·중단 기준을 개선 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
-| [workflow](workflow/SKILL.md) | 모호하거나 다단계인 작업의 인터뷰·목표 합의·실행·검토·재개 |
+| [workflow](workflow/SKILL.md) | 장기 작업의 전제 검증과 실행·재개, 마이그레이션의 항목별 검증·감사와 최종 통합 확인 |
 
 ## 설치
 
@@ -58,6 +58,8 @@ $report-polish 아래 글을 사실·수치·조건을 유지하면서 개조식
 
 ```text
 $workflow 신규 서비스 운영 개선안을 구체화해 주세요. 인터뷰로 목표와 성공·실패 기준을 맞추고, 실행·검증 체크리스트를 정리해 주세요.
+
+$workflow 합의한 이행표와 검증 데이터를 사용해 두 시스템 간 마이그레이션을 완료하세요. 항목별 근거를 이행표에 남기고 마지막에 전체 연동을 확인하세요.
 ```
 
 ```text
