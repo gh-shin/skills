@@ -1,0 +1,29 @@
+{
+  "goal": "회원 키 이행과 주문 연동",
+  "harness": "verify.mjs@v3",
+  "dataset": "migration-v2",
+  "controls": [
+    {"id":"known-good","expected":"PASS"},
+    {"id":"missing-key","expected":"FAIL"},
+    {"id":"duplicate-order","expected":"FAIL"}
+  ],
+  "items": [
+    {
+      "id": "member",
+      "features": [
+        {"id":"accuracy","criterion":"허용된 표기 변환 후 표시명 일치","total":200,"threshold":99.5},
+        {"id":"identity","criterion":"키 누락과 중복 없음","total":1,"threshold":100},
+        {"id":"complexity","criterion":"빈 값과 누락, 중복, 정상 입력을 계약대로 구별","total":4,"threshold":100},
+        {"id":"simplicity","criterion":"기존 변환 경로와 비교해 근거 없는 중간 계층과 중복 규칙 없음","review":true}
+      ]
+    },
+    {
+      "id": "final",
+      "features": [
+        {"id":"integration","criterion":"주문에서 회원을 정확히 조회","total":50,"threshold":100},
+        {"id":"complexity","criterion":"이행과 재실행에서 참조 무결성 유지","total":2,"threshold":100},
+        {"id":"simplicity","criterion":"회원과 주문이 키 변환 규칙을 각각 재정의하지 않음","review":true}
+      ]
+    }
+  ]
+}

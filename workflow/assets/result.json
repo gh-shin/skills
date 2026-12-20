@@ -1,0 +1,30 @@
+{
+  "planHash": "fb746bdb62a13c63313963da68c644d5c89879a2b90ab407738cc0291f47a67c",
+  "harness": "verify.mjs@v3",
+  "dataset": "migration-v2",
+  "controls": [
+    {"id":"known-good","observed":"PASS","repeat":"PASS","evidence":"trial-1#good"},
+    {"id":"missing-key","observed":"FAIL:missing-key","repeat":"FAIL:missing-key","evidence":"trial-1#missing"},
+    {"id":"duplicate-order","observed":"FAIL:duplicate-order","repeat":"FAIL:duplicate-order","evidence":"trial-1#duplicate"}
+  ],
+  "artifact": "candidate-42",
+  "items": [
+    {
+      "id": "member",
+      "features": [
+        {"id":"accuracy","checked":200,"passed":199,"evidence":"run-42#names"},
+        {"id":"identity","checked":1,"passed":1,"evidence":"run-42#keys"},
+        {"id":"complexity","checked":4,"passed":4,"evidence":"run-42#boundaries"},
+        {"id":"simplicity","accepted":true,"reviewer":"review-A","reason":"기존 변환 함수 하나로 네 경우를 처리하며 새 라우터가 없다.","evidence":"diff-42#member"}
+      ]
+    },
+    {
+      "id": "final",
+      "features": [
+        {"id":"integration","checked":50,"passed":50,"evidence":"run-42#orders"},
+        {"id":"complexity","checked":2,"passed":2,"evidence":"run-42#replay"},
+        {"id":"simplicity","accepted":true,"reviewer":"review-A","reason":"주문 조회가 회원의 변환 함수를 재사용한다.","evidence":"diff-42#order"}
+      ]
+    }
+  ]
+}

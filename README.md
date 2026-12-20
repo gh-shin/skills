@@ -10,7 +10,7 @@
 | [lessons-learned](lessons-learned/SKILL.md) | 재작업을 부른 판단과 전제를 추적하고 다음 작업의 검증 순서와 진행·중단 기준을 개선 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
-| [workflow](workflow/SKILL.md) | 장기 작업의 전제 검증과 실행·재개, 마이그레이션의 항목별 검증·감사와 최종 통합 확인 |
+| [workflow](workflow/SKILL.md) | [검수 기준과 하네스](workflow/references/evaluation.md) 사전 검증, 항목별 실행·감사·재개, 최종 통합 판정 |
 
 ## 설치
 
@@ -43,7 +43,7 @@ npx skills add gh-shin/skills --skill '*' --agent codex --global
 
 수동 설치가 필요한 경우 스킬 디렉터리 전체를 사용하는 에이전트의 스킬 폴더로 복사하세요. 예를 들어 Codex에서는 `report-polish/`를 `~/.agents/skills/report-polish/`에, `tech-report/`를 `~/.agents/skills/tech-report/`에 복사합니다. `tech-report`는 `references/markdown-html.md`도 함께 포함해야 합니다.
 
-`workflow/`는 `~/.agents/skills/workflow/`에 복사합니다. `SKILL.md`만 복사하지 말고 `agents/`와 `references/`를 포함한 폴더 전체를 유지하세요.
+`workflow/`는 `~/.agents/skills/workflow/`에 복사합니다. 공통 평가기와 예제를 쓸 수 있도록 `agents/`, `references/`, `scripts/`, `assets/`를 포함한 폴더 전체를 유지하세요.
 
 저장소에서 스킬을 직접 관리하려면 복사 대신 스킬 폴더를 저장소의 해당 폴더를 가리키는 심볼릭 링크로 연결할 수 있습니다. 이 경우 저장소를 이동하면 링크를 다시 설정해야 하며, 변경 사항은 커밋하고 push해야 다른 환경에 반영됩니다.
 

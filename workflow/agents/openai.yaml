@@ -1,4 +1,4 @@
 interface:
   display_name: "Workflow"
-  short_description: "전제를 점검하고 항목별 실행·검증·감사와 중단 후 재개를 관리합니다"
-  default_prompt: "$workflow 합의한 범위를 검증 가능한 단위로 나누고 각 항목의 검증과 감사를 마친 뒤 전체 결과를 확인해 주세요."
+  short_description: "검수 방법을 먼저 검증하고 항목별 기준과 통합 결과로 완료를 판정합니다"
+  default_prompt: "$workflow 검수 기준과 하네스를 먼저 확인하고 항목별 실행과 통합 검증을 마친 뒤 판정 근거를 제시해 주세요."
