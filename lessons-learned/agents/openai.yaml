@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lessons Learned"
+  short_description: "의사결정 경로를 복원하고 다음 작업에서 재발을 막을 검증 절차를 설계합니다"
+  default_prompt: "$lessons-learned 이번 작업에서 판단이 달라진 지점을 찾아 다음 작업의 진행·중단 기준을 제안해 주세요."

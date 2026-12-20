@@ -7,6 +7,7 @@
 | [article-ko](article-ko/SKILL.md) | 영문 기사 링크를 한글 번역 HTML 한 파일로 정리 |
 | [audit-app-logic](audit-app-logic/SKILL.md) | 앱 로직 조사·시나리오 검증·수정 검토 |
 | [ios-appium-wda](ios-appium-wda/SKILL.md) | Appium·WebDriverAgent로 iPhone·iPad 실기기 설치·조작·잠금·오류 진단 |
+| [lessons-learned](lessons-learned/SKILL.md) | 재작업을 부른 판단과 전제를 추적하고 다음 작업의 검증 순서와 진행·중단 기준을 개선 |
 | [report-polish](report-polish/SKILL.md) | 한국어 보고서의 작성·요약·윤문 |
 | [tech-report](tech-report/SKILL.md) | 기술·평가 보고서, 실험 기록, 설계 결정, 장애 분석의 작성·수정·검토 |
 | [workflow](workflow/SKILL.md) | 모호하거나 다단계인 작업의 인터뷰·목표 합의·실행·검토·재개 |
@@ -57,6 +58,10 @@ $report-polish 아래 글을 사실·수치·조건을 유지하면서 개조식
 
 ```text
 $workflow 신규 서비스 운영 개선안을 구체화해 주세요. 인터뷰로 목표와 성공·실패 기준을 맞추고, 실행·검증 체크리스트를 정리해 주세요.
+```
+
+```text
+$lessons-learned 시범 실험은 성공했는데 적용 범위를 넓히면서 재작업이 생겼습니다. 당시 알 수 있었던 사실을 기준으로, 다음 실험에서 무엇을 먼저 확인해야 하는지 제안해 주세요.
 ```
 
 이 저장소의 [LICENSE](LICENSE)는 Apache-2.0입니다.
